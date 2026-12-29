@@ -90,6 +90,7 @@ A web application that allows users to upload local videos or provide YouTube li
 - **Please ensure you have the right to download and process any YouTube content**
 - Only download videos that you own, have permission to use, or are in the public domain
 - Respect copyright laws and YouTube's Terms of Service
+- YouTube may require sign-in or reject automated access. This app does not accept browser cookies; for a video you own or are authorized to process, upload the source video file instead.
 
 ### Video Processing
 - Videos shorter than 29 seconds cannot produce a clip.

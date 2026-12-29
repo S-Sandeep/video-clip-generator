@@ -452,6 +452,18 @@ def youtube_video():
             if error:
                 return jsonify({'error': error}), 500
             return jsonify(result)
+    except yt_dlp.utils.DownloadError as e:
+        message = str(e)
+        if "Sign in to confirm" in message:
+            return jsonify({
+                'error': (
+                    "YouTube requires account verification for this video and is "
+                    "blocking automated access. For a video you own or are authorized "
+                    "to process, upload the source video file instead. Do not provide "
+                    "browser cookies to this app."
+                )
+            }), 403
+        return jsonify({'error': message}), 500
     except Exception as e:
         # Removed print for Windows Unicode compatibility
         # print(f"YouTube processing error: {e}")

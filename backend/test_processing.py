@@ -228,6 +228,20 @@ class ProcessVideoTests(unittest.TestCase):
             video_title='A live music concert Music live performance',
         )
 
+    def test_youtube_bot_verification_error_suggests_uploading_source(self):
+        error = app.yt_dlp.utils.DownloadError(
+            "Sign in to confirm you're not a bot"
+        )
+        with patch.object(app.yt_dlp, 'YoutubeDL', side_effect=error):
+            response = app.app.test_client().post(
+                '/youtube',
+                json={'url': 'https://www.youtube.com/watch?v=video'},
+            )
+
+        self.assertEqual(response.status_code, 403)
+        self.assertIn('upload the source video file', response.json['error'])
+        self.assertIn('Do not provide browser cookies', response.json['error'])
+
 
 if __name__ == '__main__':
     unittest.main()
