@@ -452,7 +452,7 @@ def youtube_video():
             if error:
                 return jsonify({'error': error}), 500
             return jsonify(result)
-    except yt_dlp.utils.DownloadError as e:
+    except Exception as e:
         message = str(e)
         if "Sign in to confirm" in message:
             return jsonify({
@@ -463,13 +463,9 @@ def youtube_video():
                     "browser cookies to this app."
                 )
             }), 403
-        return jsonify({'error': message}), 500
-    except Exception as e:
-        # Removed print for Windows Unicode compatibility
-        # print(f"YouTube processing error: {e}")
         # import traceback
         # traceback.print_exc()
-        return jsonify({'error': str(e)}), 500
+        return jsonify({'error': message}), 500
 
 @app.route('/clips/<filename>')
 def serve_clip(filename):

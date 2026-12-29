@@ -229,9 +229,7 @@ class ProcessVideoTests(unittest.TestCase):
         )
 
     def test_youtube_bot_verification_error_suggests_uploading_source(self):
-        error = app.yt_dlp.utils.DownloadError(
-            "Sign in to confirm you're not a bot"
-        )
+        error = RuntimeError("Sign in to confirm you're not a bot")
         with patch.object(app.yt_dlp, 'YoutubeDL', side_effect=error):
             response = app.app.test_client().post(
                 '/youtube',
