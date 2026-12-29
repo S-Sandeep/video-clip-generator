@@ -54,12 +54,9 @@ document.addEventListener('DOMContentLoaded', function() {
             method: 'POST',
             body: formData
         })
-        .then(response => response.json())
+        .then(parseApiResponse)
         .then(data => {
             hideLoading();
-            if (data.error) {
-                throw new Error(data.error);
-            }
             displayResults(data);
         })
         .catch(error => {
@@ -78,18 +75,38 @@ document.addEventListener('DOMContentLoaded', function() {
             },
             body: JSON.stringify({ url: url })
         })
-        .then(response => response.json())
+        .then(parseApiResponse)
         .then(data => {
             hideLoading();
-            if (data.error) {
-                throw new Error(data.error);
-            }
             displayResults(data);
         })
         .catch(error => {
             hideLoading();
             alert(`Error: ${error.message}`);
             console.error(error);
+        });
+    }
+
+    function parseApiResponse(response) {
+        return response.text().then(body => {
+            let data;
+            try {
+                data = JSON.parse(body);
+            } catch {
+                const detail = body.trim().slice(0, 200);
+                const suffix = detail ? `: ${detail}` : '';
+                throw new Error(
+                    `Server returned a non-JSON response (HTTP ${response.status})${suffix}`
+                );
+            }
+
+            if (!response.ok) {
+                throw new Error(data.error || `Request failed (HTTP ${response.status})`);
+            }
+            if (data.error) {
+                throw new Error(data.error);
+            }
+            return data;
         });
     }
 
