@@ -11,6 +11,8 @@ CLIP_FOLDER = 'clips'
 ALLOWED_EXTENSIONS = {'mp4', 'webm', 'ogg', 'mov', 'avi'}
 MAX_CONTENT_LENGTH = 2 * 1024 * 1024 * 1024  # 2 GB
 YTDL_FORMAT = ''  # Let yt-dlp choose the best format (by not specifying)
+CLIP_DURATION_SECONDS = 29
+MIN_HIGHLIGHT_EVENT_GAP_SECONDS = 55
 
 app = Flask(
     __name__,
@@ -236,7 +238,8 @@ def _select_highlights(activity, clip_duration, duration, np):
             continue
         if all(
             abs(start - chosen_start) >= clip_duration
-            and abs(peak_time - chosen_peak) >= clip_duration + 15
+            and abs(peak_time - chosen_peak)
+            >= max(clip_duration + 15, MIN_HIGHLIGHT_EVENT_GAP_SECONDS)
             for _, chosen_start, chosen_peak in selected
         ):
             selected.append((score, start, peak_time))
@@ -257,9 +260,12 @@ def process_video(video_path, video_filename, video_title=None):
     if duration is None:
         return None, "Could not determine video duration"
 
-    clip_duration = min(45, int(duration))
-    if clip_duration < 40:
-        return None, "Video must be at least 40 seconds long to create clips"
+    clip_duration = min(CLIP_DURATION_SECONDS, int(duration))
+    if clip_duration < CLIP_DURATION_SECONDS:
+        return None, (
+            f"Video must be at least {CLIP_DURATION_SECONDS} seconds long "
+            "to create clips"
+        )
 
     try:
         import numpy as np

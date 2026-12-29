@@ -66,9 +66,9 @@ class ProcessVideoTests(unittest.TestCase):
         self.assertEqual(len(result['clips']), 2)
         self.assertEqual(result['viralScores'], result['trendingScores'])
         self.assertTrue(all(0 <= score <= 100 for score in result['trendingScores']))
-        self.assertEqual([call.args[3] for call in create_clip.call_args_list], [45, 45])
+        self.assertEqual([call.args[3] for call in create_clip.call_args_list], [29, 29])
         self.assertGreaterEqual(
-            abs(result['clipStartTimes'][0] - result['clipStartTimes'][1]), 45
+            abs(result['clipStartTimes'][0] - result['clipStartTimes'][1]), 29
         )
 
     def test_static_video_does_not_get_evenly_split_into_clips(self):
@@ -85,22 +85,22 @@ class ProcessVideoTests(unittest.TestCase):
 
         activity = np.zeros(300)
         activity[120] = 0.5
-        selected = app._select_highlights(activity, 45, 300, np)
+        selected = app._select_highlights(activity, 29, 300, np)
 
         self.assertEqual(len(selected), 1)
         self.assertLessEqual(selected[0][1], selected[0][2])
-        self.assertLessEqual(selected[0][2], selected[0][1] + 45)
+        self.assertLessEqual(selected[0][2], selected[0][1] + 29)
 
-    def test_rejects_videos_shorter_than_forty_seconds(self):
-        with patch.object(app, 'get_video_duration', return_value=39):
+    def test_rejects_videos_shorter_than_twenty_nine_seconds(self):
+        with patch.object(app, 'get_video_duration', return_value=28):
             with patch.object(app, 'create_clip') as create_clip:
                 result, error = app.process_video('input.mp4', 'input.mp4')
 
         self.assertIsNone(result)
-        self.assertIn('at least 40 seconds', error)
+        self.assertIn('at least 29 seconds', error)
         create_clip.assert_not_called()
 
-    def test_single_highlight_gets_a_45_second_clip_and_category(self):
+    def test_single_highlight_gets_a_29_second_clip_and_category(self):
         result, error, create_clip, _ = self.run_with_frames(
             301, [(80, 130)], 300, 'fighting_game.mp4'
         )
@@ -108,17 +108,21 @@ class ProcessVideoTests(unittest.TestCase):
         self.assertIsNone(error)
         self.assertEqual(len(result['clips']), 1)
         self.assertEqual(result['category'], 'Gaming')
-        self.assertEqual(result['clipDurations'], [45])
-        self.assertEqual(create_clip.call_args.args[2:], (result['clipStartTimes'][0], 45))
+        self.assertEqual(result['clipDurations'], [29])
+        self.assertLess(max(result['clipDurations']), 30)
+        self.assertEqual(
+            create_clip.call_args.args[2:],
+            (result['clipStartTimes'][0], 29),
+        )
 
-    def test_exactly_forty_seconds_can_create_one_clip(self):
+    def test_exactly_twenty_nine_seconds_can_create_one_clip(self):
         result, error, create_clip, _ = self.run_with_frames(
-            41, [(0, 40)], 40
+            30, [(0, 30)], 29
         )
 
         self.assertIsNone(error)
         self.assertEqual(len(result['clips']), 1)
-        self.assertEqual(result['clipDurations'], [40])
+        self.assertEqual(result['clipDurations'], [29])
         create_clip.assert_called_once()
 
     def test_scans_source_beyond_thirty_minutes(self):
@@ -135,11 +139,11 @@ class ProcessVideoTests(unittest.TestCase):
 
         activity = np.zeros(300)
         activity[120:125] = 1.0
-        selected = app._select_highlights(activity, 45, 300, np)
+        selected = app._select_highlights(activity, 29, 300, np)
 
         self.assertEqual(len(selected), 1)
         score, start_time, event_time = selected[0]
-        self.assertLess(abs(start_time + 22.5 - event_time), 3)
+        self.assertLess(abs(start_time + 14.5 - event_time), 3)
         self.assertLess(round(score * 100), 100)
 
     def test_strong_audio_event_can_rank_when_visual_motion_is_flat(self):
@@ -149,7 +153,7 @@ class ProcessVideoTests(unittest.TestCase):
         audio = np.zeros(200)
         audio[70:115] = 1.0
         activity = app._combine_activity(motion, audio, np)
-        selected = app._select_highlights(activity, 45, 200, np)
+        selected = app._select_highlights(activity, 29, 200, np)
 
         self.assertEqual(len(selected), 1)
         self.assertTrue(70 <= selected[0][2] <= 115)

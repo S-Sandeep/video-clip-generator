@@ -7,7 +7,7 @@ A web application that allows users to upload local videos or provide YouTube li
 - Upload local video files (MP4, WebM, OGG, etc.)
 - Process YouTube links (downloads video using yt-dlp)
 - Scans the full video and selects up to four distinct, non-overlapping highlights
-- Creates clips around 40–45 seconds long, based on the source duration
+- Creates clips up to 29 seconds long
 - Ranks selected clips using audio/visual activity, with extra weight on brief peaks and their position in the clip
 - Infers a broad category from the filename or available YouTube title/tags
 - Provides download links for each clip
@@ -19,7 +19,7 @@ A web application that allows users to upload local videos or provide YouTube li
 2. **Processing**:
    - For YouTube: Video is downloaded using yt-dlp (ensure you have rights to download the content)
    - For both: FFmpeg scans the full video at one low-resolution frame per second and in quarter-second audio windows to reduce analysis overhead while retaining audio peak timing
-   - Candidate 40–45 second windows are ranked by sustained activity and short peaks; clips are centered around detected peaks where possible, and overlapping or weak candidates are discarded
+   - Candidate 29-second windows are ranked by sustained activity and short peaks; clips are centered around detected peaks where possible, and overlapping or weak candidates are discarded
    - A maximum of four distinct highlights are created. If none stand out, the app returns no clips instead of splitting the video to fill a quota.
 3. **Output**: 
    - 4 video clips available for download
@@ -92,7 +92,7 @@ A web application that allows users to upload local videos or provide YouTube li
 - Respect copyright laws and YouTube's Terms of Service
 
 ### Video Processing
-- Videos shorter than 40 seconds cannot produce a clip.
+- Videos shorter than 29 seconds cannot produce a clip.
 - Highlight scores are heuristic activity indicators based on audio level and frame-to-frame motion. They are not YouTube trend predictions or semantic judgments of what viewers will find interesting.
 - Category labels are inferred from the upload filename or YouTube title/tags; unclear content is labeled "Unclassified." The app does not upload video content to a third-party AI service.
 - Audio/visual activity can help surface action-heavy moments, but it does not understand the exact meaning of a scene (for example, whether a game move is a winning shot).
