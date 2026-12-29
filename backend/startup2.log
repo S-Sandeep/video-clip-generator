@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\video_clip_generator\backend\app.py", line 13, in <module>
+    import speech_recognition as sr
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\speech_recognition\__init__.py", line 11, in <module>
+    import aifc
+ModuleNotFoundError: No module named 'aifc'

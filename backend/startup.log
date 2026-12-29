@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydub\utils.py", line 14, in <module>
+    import audioop
+ModuleNotFoundError: No module named 'audioop'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\video_clip_generator\backend\app.py", line 13, in <module>
+    from pydub import AudioSegment
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydub\__init__.py", line 1, in <module>
+    from .audio_segment import AudioSegment
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydub\audio_segment.py", line 11, in <module>
+    from .utils import mediainfo_json, fsdecode
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydub\utils.py", line 16, in <module>
+    import pyaudioop as audioop
+ModuleNotFoundError: No module named 'pyaudioop'

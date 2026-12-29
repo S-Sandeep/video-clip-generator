@@ -1,0 +1,273 @@
+C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anthropic\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.102:5000
+Press CTRL+C to quit
+ * Restarting with stat
+C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anthropic\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+ * Debugger is active!
+ * Debugger PIN: 744-767-878
+127.0.0.1 - - [18/Sep/2026 13:57:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 13:57:47] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 13:57:47] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 13:57:47] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+[youtube] Extracting URL: https://www.youtube.com/watch?v=8CE0sbNUI_A
+[youtube] 8CE0sbNUI_A: Downloading webpage
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+[youtube] 8CE0sbNUI_A: Downloading visionos player API JSON
+[youtube] 8CE0sbNUI_A: Downloading m3u8 information
+[info] 8CE0sbNUI_A: Downloading 1 format(s): 398+140
+[download] uploads\Police Story 2  Kannada Full HD Movie  Saikumar  Rockline Venkatesh  Shobhraj  Thriller Manju.mp4 has already been downloaded
+127.0.0.1 - - [18/Sep/2026 14:15:00] "POST /youtube HTTP/1.1" 500 -
+ * Detected change in 'C:\\Users\\Sandeep Suresh\\video_clip_generator\\backend\\app.py', reloading
+Speech recognition dependencies missing, using empty transcript
+Error calling Claude API: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM returned an error.\nCategory: internal_server_error\nMapped message: Provider API request failed.\n\nUpstream error:\n{"message":"Internal server error","type":"internal_server_error","code":500}\n\nRequest ID: req_dd9428a7c97a44ed999d2eff556efb74'}, 'request_id': 'req_dd9428a7c97a44ed999d2eff556efb74'}
+Falling back to simulated analysis
+Error calling Claude API for description/hashtags: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM returned an error.\nCategory: internal_server_error\nMapped message: Provider API request failed.\n\nUpstream error:\n{"message":"Internal server error","type":"internal_server_error","code":500}\n\nRequest ID: req_412b66beaadf43d78191816ce0e1f22e'}, 'request_id': 'req_412b66beaadf43d78191816ce0e1f22e'}
+Falling back to simulated generation
+Unexpected error in create_clip: 'charmap' codec can't encode character '\uff5c' in position 52: character maps to <undefined>
+Failed to create clip 1
+Unexpected error in create_clip: 'charmap' codec can't encode character '\uff5c' in position 52: character maps to <undefined>
+Failed to create clip 2
+Unexpected error in create_clip: 'charmap' codec can't encode character '\uff5c' in position 52: character maps to <undefined>
+Failed to create clip 3
+Unexpected error in create_clip: 'charmap' codec can't encode character '\uff5c' in position 52: character maps to <undefined>
+Failed to create clip 4
+ * Restarting with stat
+C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anthropic\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+ * Debugger is active!
+ * Debugger PIN: 744-767-878
+127.0.0.1 - - [18/Sep/2026 14:20:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 14:20:11] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 14:20:11] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 14:20:11] "GET /script.js HTTP/1.1" 304 -
+[youtube] Extracting URL: https://www.youtube.com/watch?v=8CE0sbNUI_A
+Downloading YouTube video: https://www.youtube.com/watch?v=8CE0sbNUI_A
+[youtube] 8CE0sbNUI_A: Downloading webpage
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+[youtube] 8CE0sbNUI_A: Downloading visionos player API JSON
+[youtube] 8CE0sbNUI_A: Downloading m3u8 information
+ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1731, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1887, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1946, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3096, in process_video_result
+    raise ExtractorError(
+        'Requested format is not available. Use --list-formats for a list of available formats',
+        expected=True, video_id=info_dict['id'], ie=info_dict['extractor'])
+yt_dlp.utils.ExtractorError: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\video_clip_generator\backend\app.py", line 682, in youtube_video
+    info = ydl.extract_info(url, download=True)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1720, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1749, in wrapper
+    self.report_error(str(e), e.format_traceback())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1165, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1103, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+127.0.0.1 - - [18/Sep/2026 14:20:33] "POST /youtube HTTP/1.1" 500 -
+ * Detected change in 'C:\\Users\\Sandeep Suresh\\video_clip_generator\\backend\\app.py', reloading
+YouTube processing error: ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+ * Restarting with stat
+C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anthropic\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+ * Debugger is active!
+ * Debugger PIN: 744-767-878
+127.0.0.1 - - [18/Sep/2026 14:25:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 14:25:48] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 14:25:48] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 14:25:48] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 14:25:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 14:25:50] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 14:25:50] "GET /script.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 14:25:50] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 14:25:50] "GET /favicon.ico HTTP/1.1" 404 -
+[youtube] Extracting URL: https://www.youtube.com/watch?v=8CE0sbNUI_A
+Downloading YouTube video: https://www.youtube.com/watch?v=8CE0sbNUI_A
+[youtube] 8CE0sbNUI_A: Downloading webpage
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+[youtube] 8CE0sbNUI_A: Downloading visionos player API JSON
+[youtube] 8CE0sbNUI_A: Downloading m3u8 information
+ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1731, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1887, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1946, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3096, in process_video_result
+    raise ExtractorError(
+        'Requested format is not available. Use --list-formats for a list of available formats',
+        expected=True, video_id=info_dict['id'], ie=info_dict['extractor'])
+yt_dlp.utils.ExtractorError: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\video_clip_generator\backend\app.py", line 682, in youtube_video
+    info = ydl.extract_info(url, download=True)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1720, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1749, in wrapper
+    self.report_error(str(e), e.format_traceback())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1165, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1103, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+127.0.0.1 - - [18/Sep/2026 14:26:07] "POST /youtube HTTP/1.1" 500 -
+[youtube] Extracting URL: https://youtu.be/8CE0sbNUI_A?si=jFmsgLbaPwx1N3jE
+YouTube processing error: ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+Downloading YouTube video: https://youtu.be/8CE0sbNUI_A?si=jFmsgLbaPwx1N3jE
+[youtube] 8CE0sbNUI_A: Downloading webpage
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+[youtube] 8CE0sbNUI_A: Downloading visionos player API JSON
+[youtube] 8CE0sbNUI_A: Downloading m3u8 information
+ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1731, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1887, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1946, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3096, in process_video_result
+    raise ExtractorError(
+        'Requested format is not available. Use --list-formats for a list of available formats',
+        expected=True, video_id=info_dict['id'], ie=info_dict['extractor'])
+yt_dlp.utils.ExtractorError: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\video_clip_generator\backend\app.py", line 682, in youtube_video
+    info = ydl.extract_info(url, download=True)
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1720, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1749, in wrapper
+    self.report_error(str(e), e.format_traceback())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1165, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1103, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+127.0.0.1 - - [18/Sep/2026 14:26:47] "POST /youtube HTTP/1.1" 500 -
+ * Detected change in 'C:\\Users\\Sandeep Suresh\\video_clip_generator\\backend\\app.py', reloading
+YouTube processing error: ERROR: [youtube] 8CE0sbNUI_A: Requested format is not available. Use --list-formats for a list of available formats
+ * Restarting with stat
+C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anthropic\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+ * Debugger is active!
+ * Debugger PIN: 744-767-878
+127.0.0.1 - - [18/Sep/2026 14:31:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 14:31:45] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 14:31:45] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 14:31:45] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+[youtube] Extracting URL: https://youtu.be/8CE0sbNUI_A?si=jFmsgLbaPwx1N3jE
+Downloading YouTube video: https://youtu.be/8CE0sbNUI_A?si=jFmsgLbaPwx1N3jE
+[youtube] 8CE0sbNUI_A: Downloading webpage
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+[youtube] 8CE0sbNUI_A: Downloading visionos player API JSON
+[youtube] 8CE0sbNUI_A: Downloading m3u8 information
+[info] 8CE0sbNUI_A: Downloading 1 format(s): 399-sr+251
+[download] uploads\Police Story 2  Kannada Full HD Movie  Saikumar  Rockline Venkatesh  Shobhraj  Thriller Manju.mp4 has already been downloaded
+Traceback (most recent call last):
+  File "C:\Users\Sandeep Suresh\video_clip_generator\backend\app.py", line 684, in youtube_video
+    print(f"Prepared filename: {video_filename}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\uff5c' in position 42: character maps to <undefined>
+127.0.0.1 - - [18/Sep/2026 14:31:58] "POST /youtube HTTP/1.1" 500 -
+ * Detected change in 'C:\\Users\\Sandeep Suresh\\video_clip_generator\\backend\\app.py', reloading
+YouTube processing error: 'charmap' codec can't encode character '\uff5c' in position 42: character maps to <undefined>
+ * Restarting with stat
+C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anthropic\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+ * Debugger is active!
+ * Debugger PIN: 744-767-878
+127.0.0.1 - - [18/Sep/2026 14:36:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 14:36:39] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 14:36:39] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 14:36:39] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 14:50:00] "POST /youtube HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 15:01:37] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_1.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 15:01:37] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_2.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 15:01:37] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_3.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 15:01:37] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_4.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 15:24:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 15:24:40] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 15:24:40] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Sep/2026 15:24:40] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 15:32:14] "POST /youtube HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\Sandeep Suresh\\video_clip_generator\\backend\\app.py', reloading
+Speech recognition dependencies missing, using empty transcript
+Error calling Claude API: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM
+Falling back to simulated analysis
+Error calling Claude API for description/hashtags: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM
+Falling back to simulated generation
+Speech recognition dependencies missing, using empty transcript
+Speech recognition dependencies missing, using empty transcript
+Error calling Claude API: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM
+Falling back to simulated analysis
+Error calling Claude API for description/hashtags: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM
+Falling back to simulated generation
+Speech recognition dependencies missing, using empty transcript
+ * Restarting with stat
+C:\Users\Sandeep Suresh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anthropic\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+ * Debugger is active!
+ * Debugger PIN: 744-767-878
+127.0.0.1 - - [18/Sep/2026 18:14:43] "POST /youtube HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2026 18:14:43] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_1.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:43] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_3.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:43] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_2.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:43] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_4.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:48] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_1.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:49] "GET /sourceMap/chrome/css/download_scan_popup.css.map HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:49] "GET /sourceMap/chrome/css/interactive_balloon.css.map HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:49] "GET /sourceMap/chrome/css/download_scan_popup.css.map HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:56] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_2.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:58] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_3.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [18/Sep/2026 18:14:59] "GET /clips/Police%20Story%202%20\uff5c%20Kannada%20Full%20HD%20Movie%20\uff5c%20Saikumar%20\uff5c%20Rockline%20Venkatesh%20\uff5c%20Shobhraj%20\uff5c%20Thriller%20Manju_clip_4.mp4 HTTP/1.1" 404 -
+ * Detected change in 'C:\\Users\\Sandeep Suresh\\video_clip_generator\\backend\\app.py', reloading
+Speech recognition dependencies missing, using empty transcript
+Error calling Claude API: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM
+Falling back to simulated analysis
+Error calling Claude API for description/hashtags: Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Upstream provider NIM
+Falling back to simulated generation
+ * Restarting with stat
+  File "C:\Users\Sandeep Suresh\video_clip_generator\backend\app.py", line 665
+    except Exception as e:
+    ^^^^^^
+SyntaxError: invalid syntax
